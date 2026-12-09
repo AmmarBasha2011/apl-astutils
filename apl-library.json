@@ -1,20 +1,20 @@
 {
-  "name": "astutils",
-  "package": "astutils",
-  "version": "1.0.0",
-  "title": "مكتبة astutils — مكتبة astutils للغة APL للغة APL",
-  "description": "مكتبة astutils للغة APL. كلمات عربية للغة APL تلف حزمة astutils.",
-  "entry": "astutils_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "astutils"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "astutils"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-astutils"
+ "name": "astutils",
+ "package": "astutils",
+ "version": "1.0.0",
+ "title": "مكتبة astutils للغة APL",
+ "description": "مكتبة astutils للغة APL. كلمات عربية للغة APL تلف حزمة astutils.",
+ "entry": "astutils_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "astutils"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "astutils"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-astutils"
 }
